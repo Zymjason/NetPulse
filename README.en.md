@@ -2,7 +2,7 @@
 
 A native Windows desktop application that measures **upload / download traffic per process**, with live charts, a process leaderboard, daily / monthly statistics and offline traffic reports.
 
-![Live monitor](docs/images/app-live.png)
+![Live monitor](docs/images/app-live.jpg)
 
 ## Features
 
